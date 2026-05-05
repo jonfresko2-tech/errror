@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель — FRESKO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><span>F</span>RESKO</a>
+    <nav class="navbar">
+      <a class="navbar-link" href="index.html">Главная</a>
+      <a class="navbar-link" href="catalog.html">Каталог</a>
+      <a class="navbar-link" href="about.html">О бренде</a>
+    </nav>
+    <div class="tools">
+      <a class="tool-btn" href="cart.html" title="Корзина">🛒<span id="cart-count" class="badge">0</span></a>
+    </div>
+  </div>
+</header>
+<main class="container" id="admin-page">
+  <div class="page-title">
+    <div>
+      <p class="breadcrumbs"><a href="index.html">Главная</a> / Админ</p>
+      <h1>Админ-панель</h1>
+    </div>
+  </div>
+  <div id="admin-login" class="account-grid">
+    <div class="admin-card">
+      <h2>Вход администратора</h2>
+      <div class="form-group"><label>Логин</label><input id="admin-username" type="text" value="admin"></div>
+      <div class="form-group"><label>Пароль</label><input id="admin-password" type="password" value="admin"></div>
+      <button id="admin-login-btn" class="btn btn-primary" type="button">Войти</button>
+    </div>
+  </div>
+  <div id="admin-panel" class="admin-panel" style="display:none;">
+    <div class="admin-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;">
+        <h2>Товары</h2>
+        <button id="admin-add-product" class="btn btn-secondary" type="button">Добавить товар</button>
+      </div>
+      <div style="overflow:auto;">
+        <table class="admin-table">
+          <thead><tr><th>ID</th><th>Название</th><th>Категория</th><th>Цена</th><th>Цвет</th></tr></thead>
+          <tbody id="admin-product-table"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="admin-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;">
+        <h2>Заказы</h2>
+        <button id="admin-logout" class="btn btn-secondary" type="button">Выйти</button>
+      </div>
+      <div style="overflow:auto;">
+        <table class="admin-table">
+          <thead><tr><th>#</th><th>Клиент</th><th>Доставка</th><th>Оплата</th><th>Статус</th></tr></thead>
+          <tbody id="admin-order-table"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>FRESKO</h3>
+      <p>Управление витриной и заказами.</p>
+    </div>
+    <div>
+      <h3>Ссылки</h3>
+      <a href="catalog.html">Каталог</a>
+      <a href="account.html">Личный кабинет</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+    <div>
+      <h3>Поддержка</h3>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div>
+      <h3>Подписка</h3>
+      <input type="email" placeholder="Ваш email">
+      <a class="btn btn-primary" href="#">Подписаться</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 FRESKO</span>
+    <span>Instagram · VK · Telegram</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — FRESKO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><span>F</span>RESKO</a>
+    <nav class="navbar">
+      <div class="navbar-item">
+        <a class="navbar-link" href="#">Мужчины</a>
+        <div class="mega-menu">
+          <a href="catalog.html?category=men-tshirts">Футболки</a>
+          <a href="catalog.html?category=men-hoodies">Худи</a>
+          <a href="catalog.html?category=men-jeans">Джинсы</a>
+        </div>
+      </div>
+      <div class="navbar-item">
+        <a class="navbar-link" href="#">Женщины</a>
+        <div class="mega-menu">
+          <a href="catalog.html?category=women-dresses">Платья</a>
+          <a href="catalog.html?category=women-jeans">Джинсы</a>
+          <a href="catalog.html?category=women-blouses">Блузы</a>
+        </div>
+      </div>
+      <div class="navbar-item">
+        <a class="navbar-link" href="catalog.html?category=accessories">Аксессуары</a>
+      </div>
+      <a class="navbar-link" href="catalog.html">Новинки</a>
+      <a class="navbar-link" href="catalog.html">Sale</a>
+    </nav>
+    <div class="search-wrap">
+      <input id="site-search" type="search" placeholder="Искать товар" autocomplete="off">
+      <div id="search-results" class="search-dropdown"></div>
+    </div>
+    <div class="tools">
+      <a class="tool-btn" href="account.html" title="Войти">👤</a>
+      <a class="tool-btn" href="favorites.html" title="Избранное">❤<span id="favorites-count" class="badge">0</span></a>
+      <a class="tool-btn" href="cart.html" title="Корзина">🛒<span id="cart-count" class="badge">0</span></a>
+    </div>
+  </div>
+</header>
+<main class="container" id="contacts-page">
+  <div class="page-title">
+    <div>
+      <p class="breadcrumbs"><a href="index.html">Главная</a> / Контакты</p>
+      <h1>Контакты</h1>
+    </div>
+  </div>
+  <div class="account-grid">
+    <div class="admin-card" id="contact-info"></div>
+    <div class="admin-card">
+      <h2>Написать нам</h2>
+      <div class="form-group"><label>Имя</label><input type="text"></div>
+      <div class="form-group"><label>Почта</label><input type="email"></div>
+      <div class="form-group"><label>Сообщение</label><textarea rows="5"></textarea></div>
+      <button class="btn btn-primary" type="button">Отправить</button>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>FRESKO</h3>
+      <p>Свяжитесь с нами для поддержки и вопросов по заказам.</p>
+    </div>
+    <div>
+      <h3>Меню</h3>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О бренде</a>
+      <a href="blog.html">Журнал</a>
+    </div>
+    <div>
+      <h3>Инфо</h3>
+      <a href="faq.html">FAQ</a>
+      <a href="account.html">Личный кабинет</a>
+    </div>
+    <div>
+      <h3>Подписка</h3>
+      <input type="email" placeholder="Ваш email">
+      <a class="btn btn-primary" href="#">Подписаться</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 FRESKO</span>
+    <span>Instagram · VK · Telegram</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

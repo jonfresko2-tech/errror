@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — FRESKO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><span>F</span>RESKO</a>
+    <nav class="navbar">
+      <div class="navbar-item">
+        <a class="navbar-link" href="#">Мужчины</a>
+        <div class="mega-menu">
+          <a href="catalog.html?category=men-tshirts">Футболки</a>
+          <a href="catalog.html?category=men-hoodies">Худи</a>
+          <a href="catalog.html?category=men-jeans">Джинсы</a>
+        </div>
+      </div>
+      <div class="navbar-item">
+        <a class="navbar-link" href="#">Женщины</a>
+        <div class="mega-menu">
+          <a href="catalog.html?category=women-dresses">Платья</a>
+          <a href="catalog.html?category=women-jeans">Джинсы</a>
+          <a href="catalog.html?category=women-blouses">Блузы</a>
+        </div>
+      </div>
+      <div class="navbar-item">
+        <a class="navbar-link" href="catalog.html?category=accessories">Аксессуары</a>
+      </div>
+      <a class="navbar-link" href="catalog.html">Новинки</a>
+      <a class="navbar-link" href="catalog.html">Sale</a>
+    </nav>
+    <div class="search-wrap">
+      <input id="site-search" type="search" placeholder="Искать в каталоге" autocomplete="off">
+      <div id="search-results" class="search-dropdown"></div>
+    </div>
+    <div class="tools">
+      <a class="tool-btn" href="account.html" title="Войти">👤</a>
+      <a class="tool-btn" href="favorites.html" title="Избранное">❤<span id="favorites-count" class="badge">0</span></a>
+      <a class="tool-btn" href="cart.html" title="Корзина">🛒<span id="cart-count" class="badge">0</span></a>
+    </div>
+  </div>
+</header>
+<main class="container" id="cart-page">
+  <div class="page-title">
+    <div>
+      <p class="breadcrumbs"><a href="index.html">Главная</a> / Корзина</p>
+      <h1>Корзина</h1>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:2fr 1fr;gap:28px;">
+    <section>
+      <table class="cart-table">
+        <thead>
+          <tr><th>Товар</th><th>Цена</th><th>Кол-во</th><th>Сумма</th><th></th></tr>
+        </thead>
+        <tbody id="cart-list"></tbody>
+      </table>
+    </section>
+    <aside class="order-summary">
+      <h3>Итог заказа</h3>
+      <dl>
+        <dt>Сумма</dt><dd id="order-total" data-value="0">0 ₽</dd>
+      </dl>
+      <div class="form-group">
+        <label for="promo-code">Промокод</label>
+        <input id="promo-code" type="text" placeholder="Введите код">
+      </div>
+      <button id="apply-promo" class="btn btn-secondary" type="button">Применить</button>
+      <button id="checkout-go" class="btn btn-primary" type="button" style="width:100%;margin-top:18px;">Оформить заказ</button>
+    </aside>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>FRESKO</h3>
+      <p>Стильные городские вещи для каждого дня.</p>
+    </div>
+    <div>
+      <h3>Меню</h3>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О бренде</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+    <div>
+      <h3>Поддержка</h3>
+      <a href="faq.html">FAQ</a>
+      <a href="account.html">Личный кабинет</a>
+    </div>
+    <div>
+      <h3>Подписка</h3>
+      <input type="email" placeholder="Ваш email">
+      <a class="btn btn-primary" href="#">Подписаться</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 FRESKO</span>
+    <span>Instagram · VK · Telegram</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

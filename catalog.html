@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — FRESKO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><span>F</span>RESKO</a>
+    <nav class="navbar">
+      <div class="navbar-item">
+        <a class="navbar-link" href="#">Мужчины</a>
+        <div class="mega-menu">
+          <a href="catalog.html?category=men-tshirts">Футболки</a>
+          <a href="catalog.html?category=men-hoodies">Худи</a>
+          <a href="catalog.html?category=men-jeans">Джинсы</a>
+        </div>
+      </div>
+      <div class="navbar-item">
+        <a class="navbar-link" href="#">Женщины</a>
+        <div class="mega-menu">
+          <a href="catalog.html?category=women-dresses">Платья</a>
+          <a href="catalog.html?category=women-jeans">Джинсы</a>
+          <a href="catalog.html?category=women-blouses">Блузы</a>
+        </div>
+      </div>
+      <div class="navbar-item">
+        <a class="navbar-link" href="catalog.html?category=accessories">Аксессуары</a>
+      </div>
+      <a class="navbar-link" href="catalog.html">Новинки</a>
+      <a class="navbar-link" href="catalog.html">Sale</a>
+    </nav>
+    <div class="search-wrap">
+      <input id="site-search" type="search" placeholder="Искать в каталоге" autocomplete="off">
+      <div id="search-results" class="search-dropdown"></div>
+    </div>
+    <div class="tools">
+      <a class="tool-btn" href="account.html" title="Войти">👤</a>
+      <a class="tool-btn" href="favorites.html" title="Избранное">❤<span id="favorites-count" class="badge">0</span></a>
+      <a class="tool-btn" href="cart.html" title="Корзина">🛒<span id="cart-count" class="badge">0</span></a>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <div class="page-title">
+    <div>
+      <p class="breadcrumbs"><a href="index.html">Главная</a> / Каталог</p>
+      <h1>Каталог</h1>
+    </div>
+    <a class="btn btn-primary" id="compare-action" href="#">Сравнить</a>
+  </div>
+  <div style="display:grid;grid-template-columns:280px 1fr;gap:28px;">
+    <aside class="filter-panel">
+      <div class="filter-group">
+        <h3>Категория</h3>
+        <select id="filter-category">
+          <option value="">Все категории</option>
+          <option value="men-tshirts">Мужские футболки</option>
+          <option value="men-hoodies">Мужские худи</option>
+          <option value="men-jeans">Мужские джинсы</option>
+          <option value="women-dresses">Женские платья</option>
+          <option value="women-jeans">Женские джинсы</option>
+          <option value="women-blouses">Женские блузы</option>
+          <option value="unisex-sweats">Унисекс свитшоты</option>
+          <option value="unisex-jackets">Унисекс куртки</option>
+          <option value="accessories">Аксессуары</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <h3>Пол</h3>
+        <div class="checkbox-row">
+          <label><input type="checkbox" name="gender" value="Мужской"> Мужской</label>
+          <label><input type="checkbox" name="gender" value="Женский"> Женский</label>
+          <label><input type="checkbox" name="gender" value="Унисекс"> Унисекс</label>
+        </div>
+      </div>
+      <div class="filter-group">
+        <h3>Размер</h3>
+        <div class="size-row" id="size-filter">
+          <label><input type="checkbox" name="size" value="XS">XS</label>
+          <label><input type="checkbox" name="size" value="S">S</label>
+          <label><input type="checkbox" name="size" value="M">M</label>
+          <label><input type="checkbox" name="size" value="L">L</label>
+          <label><input type="checkbox" name="size" value="XL">XL</label>
+          <label><input type="checkbox" name="size" value="XXL">XXL</label>
+        </div>
+      </div>
+      <div class="filter-group">
+        <h3>Цвет</h3>
+        <div class="checkbox-row">
+          <label><input type="checkbox" name="color" value="black"> Черный</label>
+          <label><input type="checkbox" name="color" value="white"> Белый</label>
+          <label><input type="checkbox" name="color" value="gray"> Серый</label>
+          <label><input type="checkbox" name="color" value="yellow"> Желтый</label>
+          <label><input type="checkbox" name="color" value="blue"> Синий</label>
+          <label><input type="checkbox" name="color" value="green"> Зеленый</label>
+        </div>
+      </div>
+      <div class="filter-group">
+        <h3>Цена</h3>
+        <div class="range-row">
+          <input id="price-min" type="number" min="1500" max="8000" value="1500">
+          <input id="price-max" type="number" min="1500" max="8000" value="8000">
+        </div>
+      </div>
+      <div class="filter-group">
+        <h3>Сезон</h3>
+        <div class="checkbox-row">
+          <label><input type="checkbox" name="season" value="Весна-лето"> Весна-лето</label>
+          <label><input type="checkbox" name="season" value="Осень-зима"> Осень-зима</label>
+        </div>
+      </div>
+    </aside>
+    <section>
+      <div class="section-title" style="margin-top:0;">
+        <div>
+          <p class="badge-pill">Найдено товаров</p>
+        </div>
+        <div>
+          <label for="sort-by">Сортировка:</label>
+          <select id="sort-by">
+            <option value="new">По новизне</option>
+            <option value="price-asc">По цене ↑</option>
+            <option value="price-desc">По цене ↓</option>
+          </select>
+        </div>
+      </div>
+      <div id="catalog-grid" class="product-list"></div>
+      <div id="pagination" class="pagination"></div>
+    </section>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>FRESKO</h3>
+      <p>Современная одежда для городского гардероба.</p>
+    </div>
+    <div>
+      <h3>Навигация</h3>
+      <a href="index.html">Главная</a>
+      <a href="about.html">О бренде</a>
+      <a href="blog.html">Журнал</a>
+    </div>
+    <div>
+      <h3>Информация</h3>
+      <a href="contacts.html">Контакты</a>
+      <a href="faq.html">FAQ</a>
+      <a href="account.html">Личный кабинет</a>
+    </div>
+    <div>
+      <h3>Подписка</h3>
+      <input type="email" placeholder="Ваш email">
+      <a class="btn btn-primary" href="#">Подписаться</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 FRESKO</span>
+    <span>Instagram · VK · Telegram</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FRESKO — современная городская одежда</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><span>F</span>RESKO</a>
+    <nav class="navbar">
+      <div class="navbar-item">
+        <a class="navbar-link" href="#">Мужчины</a>
+        <div class="mega-menu">
+          <a href="catalog.html?category=men-tshirts">Футболки</a>
+          <a href="catalog.html?category=men-hoodies">Худи</a>
+          <a href="catalog.html?category=men-jeans">Джинсы</a>
+        </div>
+      </div>
+      <div class="navbar-item">
+        <a class="navbar-link" href="#">Женщины</a>
+        <div class="mega-menu">
+          <a href="catalog.html?category=women-dresses">Платья</a>
+          <a href="catalog.html?category=women-jeans">Джинсы</a>
+          <a href="catalog.html?category=women-blouses">Блузы</a>
+        </div>
+      </div>
+      <div class="navbar-item">
+        <a class="navbar-link" href="catalog.html?category=accessories">Аксессуары</a>
+      </div>
+      <a class="navbar-link" href="catalog.html">Новинки</a>
+      <a class="navbar-link" href="catalog.html">Sale</a>
+    </nav>
+    <div class="search-wrap">
+      <input id="site-search" type="search" placeholder="Искать в коллекции Fresko..." autocomplete="off">
+      <div id="search-results" class="search-dropdown"></div>
+    </div>
+    <div class="tools">
+      <a class="tool-btn" href="account.html" title="Войти">👤</a>
+      <a class="tool-btn" href="favorites.html" title="Избранное">❤<span id="favorites-count" class="badge">0</span></a>
+      <a class="tool-btn" href="cart.html" title="Корзина">🛒<span id="cart-count" class="badge">0</span></a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="container hero">
+    <div class="hero-content">
+      <span class="hero-label">Новинки сезона</span>
+      <h1 class="hero-title">Городская одежда<br>для твоего ритма</h1>
+      <p class="hero-text">Яркие образы в стиле streetwear, удобные ткани и современный крой. Ознакомьтесь с новой коллекцией FRESKO и найдите свой идеальный комплект.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="catalog.html">Смотреть каталог</a>
+        <a class="btn btn-secondary" href="about.html">О бренде</a>
+      </div>
+    </div>
+  </section>
+  <section class="container" style="margin-top: 40px;">
+    <div class="section-title">
+      <h2>Быстрые подборки</h2>
+      <a class="btn btn-secondary" href="catalog.html">Все коллекции</a>
+    </div>
+    <div class="collection-grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=900&q=80" alt="Тренды сезона">
+        <div class="card-body">
+          <h3 class="card-title">Тренды сезона</h3>
+          <p class="card-subtitle">Собрали лучшие образы, которые легко вписываются в повседневную жизнь.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723df?auto=format&fit=crop&w=900&q=80" alt="Хиты продаж">
+        <div class="card-body">
+          <h3 class="card-title">Хиты продаж</h3>
+          <p class="card-subtitle">Популярные модели, которые уже выбрали сотни покупателей.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c58e?auto=format&fit=crop&w=900&q=80" alt="Капсула Fresko">
+        <div class="card-body">
+          <h3 class="card-title">Капсула Fresko</h3>
+          <p class="card-subtitle">Универсальные вещи для минималистичного образа городского жителя.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="container" style="margin-top: 48px;">
+    <div class="section-title"><h2>Почему Fresko?</h2></div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <div class="feature-icon">🚚</div>
+        <h3>Бесплатная доставка</h3>
+        <p>Доставка по России на заказы от 5000 ₽. Удобные курьерские службы и пункты выдачи.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3>Простой возврат</h3>
+        <p>Возврат товара в течение 14 дней без лишних вопросов — мы ценим ваше спокойствие.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>Оригинальное качество</h3>
+        <p>Ткани, пошив и фурнитура протестированы для ежедневного использования.</p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>FRESKO</h3>
+      <p>Современная городская одежда для тех, кто ценит стиль и удобство.</p>
+    </div>
+    <div>
+      <h3>Магазин</h3>
+      <a href="catalog.html">Каталог</a>
+      <a href="about.html">О бренде</a>
+      <a href="blog.html">Журнал</a>
+    </div>
+    <div>
+      <h3>Поддержка</h3>
+      <a href="contacts.html">Контакты</a>
+      <a href="faq.html">FAQ</a>
+      <a href="account.html">Личный кабинет</a>
+    </div>
+    <div class="newsletter">
+      <h3>Подписка</h3>
+      <p>Получайте новости о новых коллекциях и специальных предложениях.</p>
+      <input type="email" placeholder="Ваш email">
+      <a class="btn btn-primary" href="#">Подписаться</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 FRESKO. Все права защищены.</span>
+    <span>Социальные сети: Instagram · VK · Telegram</span>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
